@@ -7,7 +7,7 @@ const projects = [
     accent: "#2b1d1a",
     monogram: "P",
     image: "assets/images/podly.png",
-    link: "https://www.figma.com/proto/5urj0Zn0OshkcnxefVQzrv/Team-Ramsey-Designs?node-id=1085-7747&p=f&t=uEj2moeDoUosxOxX-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A3&starting-point-node-id=1085%3A7716",
+    link: "https://www.figma.com/proto/5urj0Zn0OshkcnxefVQzrv/Team-Ramsey-Designs?node-id=1167-3126&page-id=1%3A3&starting-point-node-id=1085%3A7716&t=7KtSitYAUEZwEcZM-1",
     processLink: "podly-process.html",
   },
   {
